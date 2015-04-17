@@ -8,3 +8,7 @@
 | 1 | 0 | 1 | /peptide/:peptide/modification/:mod/dataset/list | /peptide/:peptide/modification/:mod/peptide/list | /peptide/:peptide/modification/:mod/psm/list |
 | 0 | 1 | 1 | /protein/:protein/modification/:mod/dataset/list | /protein/:protein/modification/:mod/peptide/list | /protein/:protein/modification/:mod/psm/list |
 | 1 | 1 | 1 | /peptide/:peptide/protein/:protein/modification/:mod/dataset/list | /peptide/:peptide/protein/:protein/modification/:mod/peptide/list | /peptide/:peptide/protein/:protein/modification/:mod/psm/list |
+
+
+Sample URLs:
+
