@@ -16,7 +16,7 @@ Sample URLs:
 | Peptide        | Protein           | Mod  | Dataset API | Peptide API | PSM API | Protein |
 |:------:|:------:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | 0 | 0 | 0 | | | |
-| 1 | 0 | 0 |  |  | [link](http://localhost:3001/peptide/AAIAALDGQSLPR/psm/list) |
+| 1 | 0 | 0 | [link](http://localhost:3001/peptide/AAIAALDGQSLPR/dataset/list) |  | [link](http://localhost:3001/peptide/AAIAALDGQSLPR/psm/list) |
 | 0 | 1 | 0 | [link](http://localhost:3001/protein/1/dataset/list) | [link](http://localhost:3001/protein/1/peptide/list) | [link](http://localhost:3001/protein/1/psm/list) |
 | 0 | 0 | 1 | [link](http://localhost:3001/modification/1/dataset/list) | [link](http://localhost:3001/modification/1/peptide/list) | [link](http://localhost:3001/modification/1/psm/list) |
 | 1 | 1 | 0 | [link](http://localhost:3001/protein/1/peptide/AAIAALDGQSLPR/dataset/list) | /peptide/:peptide/protein/:protein/peptide/list | /peptide/:peptide/protein/:protein/psm/list |
