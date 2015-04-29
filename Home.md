@@ -1,1 +1,1 @@
-Welcome to the proxi-demo wiki!
+Test implementation: http://proxi-demo.herokuapp.com/
