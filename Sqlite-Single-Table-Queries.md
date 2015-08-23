@@ -1,3 +1,9 @@
+For PSMs
+
+`SELECT modified_sequence FROM Result WHERE sequence="FGANAILGVSLAVCK";`
+
+
+
 For Peptide Sequences
 
 `SELECT sequence, count(DISTINCT modified_sequence) as variant_count, count(*) as psm_count FROM ( SELECT * FROM Result  ) GROUP BY sequence ORDER BY psm_count DESC;`
